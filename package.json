@@ -1,0 +1,22 @@
+{
+  "name": "devopspipeline",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "run": "node index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shaah1d/DevopsPipeline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shaah1d/DevopsPipeline/issues"
+  },
+  "homepage": "https://github.com/shaah1d/DevopsPipeline#readme"
+}
